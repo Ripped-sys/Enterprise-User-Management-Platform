@@ -1,0 +1,24 @@
+﻿# IDE
+.idea/
+*.iml
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node / Vue
+shopping_ui/node_modules/
+shopping_ui/dist/
+shopping_ui/npm-debug.log*
+shopping_ui/yarn-debug.log*
+shopping_ui/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

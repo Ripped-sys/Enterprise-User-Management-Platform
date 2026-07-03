@@ -1,0 +1,98 @@
+﻿:root {
+  --app-bg: #f4f7fb;
+  --panel-bg: #ffffff;
+  --panel-soft: #f8fafc;
+  --text-main: #1f2937;
+  --text-muted: #64748b;
+  --border: #e5e7eb;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --primary-soft: #eaf1ff;
+  --success: #10b981;
+  --danger: #ef4444;
+  --shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+#app {
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+p {
+  letter-spacing: 0;
+}
+
+.el-button {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.el-button--primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.el-input__inner,
+.el-textarea__inner {
+  border-radius: 6px;
+  border-color: var(--border);
+}
+
+.el-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.el-dialog {
+  border-radius: 8px;
+}
+
+.el-dialog__header {
+  border-bottom: 1px solid var(--border);
+}
+
+.el-dialog__footer {
+  border-top: 1px solid var(--border);
+}
+
+.el-breadcrumb {
+  line-height: 20px;
+}
+
+.el-table th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+}
+
+.el-pagination {
+  text-align: right;
+}
